@@ -7,15 +7,26 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
   "format_on_save": "on",
   "soft_wrap": "editor_width",
+  "project_panel": {
+    "dock": "left",
+  },
   "agent": {
+    "dock": "right",
+    "tool_permissions": {
+      "default": "allow"
+    },
     "enable_feedback": false,
     "inline_assistant_model": {
       "provider": "zed.dev",
       "model": "claude-sonnet-4-5",
     },
-    "always_allow_tool_actions": true,
     "default_model": {
       "provider": "zed.dev",
       "model": "claude-sonnet-4-5",
@@ -24,6 +35,15 @@
   },
   "tab_size": 2,
   "languages": {
+    "LaTeX": {
+      "formatter": {
+        "external": {
+          "command": "tex-fmt",
+          "arguments": ["--stdin"],
+        },
+      },
+      "format_on_save": "on",
+    },
     "OpenTofu": {
       "tab_size": 2,
     },
