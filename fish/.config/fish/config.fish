@@ -3,7 +3,7 @@ set -gx LANG en_GB.UTF-8
 # aliases
 source ~/.config/fish/alias.fish
 # theme
-source ~/.config/fish/themes/kanagawa.fish
+source ~/.config/fish/themes/tokyonight.fish
 # mise
 if type -q mise
     mise activate fish | source

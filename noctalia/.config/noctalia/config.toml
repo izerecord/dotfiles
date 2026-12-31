@@ -1,0 +1,22 @@
+# Changes made in Noctalia's settings UI are saved to
+# ~/.local/state/noctalia/settings.toml, which overrides this file.
+
+[theme]
+mode = "dark"
+source = "builtin"
+builtin = "Tokyo-Night"
+sync_color_scheme = true # sets the GNOME color-scheme that apps read
+
+[theme.templates]
+builtin_ids = ["niri", "gtk3", "gtk4"]
+community_ids = ["zed"]
+
+[wallpaper.default]
+path = "/usr/share/wallpapers/cachyos-wallpapers/BlueFeathers.png"
+
+[backdrop]
+enabled = true # blurred wallpaper in the niri overview
+
+[shell]
+niri_overview_type_to_launch_enabled = true
+niri_overview_close_on_launch_enabled = true

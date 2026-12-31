@@ -9,7 +9,7 @@ configurations whenever possible. This results to minimal setup and keeps mainta
 
 ## Aesthetics
 
-Everything is themed to [Kanagawa](https://github.com/rebelot/kanagawa.nvim), at least for now.
+Everything is themed to [Tokyo Night](https://github.com/folke/tokyonight.nvim), at least for now.
 
 [Omarchy](https://omarchy.org/) helps tremendously here, providing consistent theming across
 applications and allowing for easy customization and theme switching when desired.
